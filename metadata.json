@@ -1,0 +1,6 @@
+{
+  "name": "LIFE OS",
+  "description": "A personal dashboard to organize daily tasks, focused study sessions, quick notes, personal savings records, and football training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
